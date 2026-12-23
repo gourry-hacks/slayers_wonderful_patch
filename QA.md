@@ -1,3 +1,40 @@
+# Release verification — 2026-12-23.1
+
+The English BIN SHA-256 is
+`084a159d47215edc925153260d0ee8e1063853b91dc211f8f40c5645b124122c`.
+The CUE is unchanged. Apply this cumulative patch to the supported original
+Japanese BIN and boot the new CUE with automatic state resume disabled.
+
+- Reading back the disc confirmed 3,417 translated entries across 11,514
+  occurrences in 41 script overlays. All source line counts and the
+  24-cell limit were preserved. All 301 fixed item and spell names matched.
+  The update changes 501 entries at 1,330 occurrences and ten inventory names.
+- The script prefixes differ from the Japanese disc only at the 64 reviewed
+  menu operands and 23 caption sizes. All 263 sectors changed since
+  November 5 passed checksum regeneration. Movie decode checks passed for
+  all 18 subtitled movies, with all 8,640 XA sectors preserved.
+- PCSX ReARMed and Beetle PSX each reached the field after the first
+  battle in a 24,000-frame opening run. Each core displayed all 23 caption
+  and width pairs through a controlled map trigger. Controller walks
+  independently checked Old Castle and the Sairaag road.
+- Both cores displayed the correct item names and counts for one recipe
+  per distinct Shard Exchange result (46 per core). Five names regained
+  their apostrophes. Both cores passed the explanation, cancellation,
+  full inventory and Flare Blade crafting checks.
+- Static checks covered 305 composed displays, including prices, inn rates
+  and card ranks. The 16 layout and text regression tests passed. These
+  checks used selected values and branches. No physical card failure
+  was induced.
+- The three-part XOR patch reproduced both output files byte for byte.
+  The localization export yielded 3,319 entries. Building with an empty
+  catalog reproduced the English BIN exactly. All six patcher tests and
+  ten localization tests passed.
+
+Coverage includes controlled fixtures and targeted play. A full playthrough
+remains outstanding. The world caption for Viola’s Secret Base uses a centered
+acute mark as its apostrophe. Shared party names and the gold label may
+appear lowercase in ordinary messages.
+
 # Release verification — 2026-11-05.1
 
 Target BIN SHA-256:

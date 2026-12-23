@@ -12,14 +12,12 @@ characters are mapped to valid two-byte font carriers; the game itself does
 not acquire a Unicode renderer. English letters and punctuation keep their
 existing glyphs. Every ELS record and disc extent keeps its original size;
 code/control prefixes stay byte-identical to the reviewed English base, and
-the TAG index stays byte-identical to the original. The adapter checks the
-base's 61 reviewed menu-position/width immediates and 20 world-caption size
-values against the original code/data;
-all other prefix bytes must match. A bank that
-overflows fails with its required size and capacity. The secondary menu
-renderer (indices 54–204 and scene-specific positioned labels identified in
-`menu_layout.json`), earlier shared labels, fixed executable labels,
-battle graphics and FMVs retain English.
+the TAG index stays byte-identical to the original. The adapter checks
+64 menu layout operands and 23 world caption sizes against the original
+disc. All other prefix bytes must match. If a bank overflows, the error
+includes its required size and capacity. Shared indices below 205,
+scene-specific positioned labels identified in `menu_layout.json`, fixed
+executable labels, battle graphics and FMVs retain English.
 
 ## Requirements
 
@@ -109,11 +107,10 @@ python3 -m unittest discover -s localization/tests -v
 
 The adapter pins the English base and fails closed on a new release until its
 layout/font assumptions are reviewed. The current supported English base is
-**2026-11-05.1**, including the menu-layout fixes, revised dialogue and standard
-controls update. Re-export against this base when updating a catalog; the eighteen
-scene-specific positioned strings, including world-map labels, removed from
-the primary catalog retain
-English. Existing catalog files are never automatically overwritten.
+**2026-12-23.1**, including the dialogue, world-map, menu and small-font
+revisions. Re-export against this base when updating a catalog. The same
+eighteen scene-specific positioned strings remain outside the primary
+catalog and retain English. Existing catalog files are never automatically overwritten.
 Keep original-disc extraction local;
 commit intentional target-language catalogs separately, not generated source
 inventories or disc images. See the repository `QA.md` for tested coverage.
