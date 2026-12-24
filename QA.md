@@ -1,3 +1,21 @@
+# Release verification — 2026-12-24.3
+
+The English BIN SHA-256 is
+`1c46bebf52098dd7cfb1b15fa826846e7b270858727ef881659143772fe0e641`.
+The generated CUE continues to reference `wonderful_patched.bin`.
+
+- Compared all 41 script banks against 2026-12-24.2. Exactly 471 unique
+  entries changed across 981 indexed occurrences. Event instructions and
+  all other indexed strings are unchanged. The only executable change
+  is the 72-pixel Charm Potion inventory label in an 84-pixel field.
+- Checked the revised messages in an isolated dialogue test scene on
+  PCSX ReARMed. This verifies the text layout. Timed events and choices
+  still need testing in context during a full playthrough.
+- Both Beetle PSX and PCSX ReARMed reached the field after the opening
+  battle in 24,000-frame runs on the production image.
+- Applying the three XOR parts to the verified Japanese BIN recreated
+  the tested BIN and CUE byte for byte.
+
 # Release verification — 2026-12-24.2
 
 The English BIN SHA-256 is

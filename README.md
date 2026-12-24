@@ -1,10 +1,10 @@
 # Slayers Wonderful English Patch
 
-Version **2026-12-24.2**, for the Japanese PlayStation release **SLPS-01599**.
+Version **2026-12-24.3**, for the Japanese PlayStation release **SLPS-01599**.
 
 ## Patch your image (Windows or Linux)
 
-1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-24.2.zip)
+1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-24.3.zip)
    and extract it. Install Python 3.10 or newer if needed.
 2. Open a terminal in the extracted folder and run the command for your system,
    replacing the example with the path to your **original Japanese BIN**:
@@ -57,6 +57,16 @@ from a fresh boot and use an ordinary memory-card save: old emulator save states
 retain the previous executable and already-loaded graphics.
 
 ## New in this release
+
+- Revised 471 English entries across 981 appearances, including character
+  banter, quest directions and puzzle instructions.
+- Restored landmarks, return destinations and the distinction between
+  weakening a barrier and clearing a route. Matching map and inventory
+  names make it easier to follow directions.
+- Corrected the yellow potion's inventory label to **Charm Potion**.
+  The red potion is **Lover Trap**. Their effects are unchanged.
+
+## December 24 Fog Lamp update (included)
 
 **Fog Lamp** is always first in the field Items menu, even on existing saves.
 Select it to toggle the lamp.
@@ -150,7 +160,7 @@ a claim of a complete Wonderful playthrough.
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original `sw.bin` | 523117728 | `93560e9c0151baa2fa1321fe056637ef8a42962ef65b80156191b45a1b4bbfc2` |
-| English `wonderful_patched.bin` | 523117728 | `174bd15702a483b976708951a64539c0bfc4cb92b5ce7baa52e4c460d82b7a27` |
+| English `wonderful_patched.bin` | 523117728 | `1c46bebf52098dd7cfb1b15fa826846e7b270858727ef881659143772fe0e641` |
 | English `wonderful_patched.cue` | 83 | `de66f8498a58a5bc5f8aff03f53b01ee48a5258fe211a4046c37cb44da445eaa` |
 
 No input CUE is required or checked. The optional `--cue` argument is accepted
@@ -176,7 +186,7 @@ It packages an already-built translation; it does not build the translation
 from the original game assets. Parts are limited to 45 MiB each.
 
 ```sh
-python3 maintainer/build_release.py --patch-version 2026-12-24.2
+python3 maintainer/build_release.py --patch-version 2026-12-24.3
 ```
 
 ## Other languages
