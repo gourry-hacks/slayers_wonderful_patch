@@ -433,8 +433,8 @@ The rebuilt canonical BIN matches the tested rendering-repair candidate:
 The release patcher reconstructed both BIN and CUE from the original Japanese
 files. Their SHA-256 hashes and complete byte comparisons match the canonical
 outputs. All 41,240 sectors changed from the Japanese disc independently match
-the fresh build's sector hashes. Eva's BIN/CUE downloads were refreshed to this
-same build. The XOR data occupies 66,927,180 bytes across three parts.
+the fresh build's sector hashes. The XOR data occupies 66,927,180 bytes across
+three parts.
 
 ## Rendering and safety checks
 
