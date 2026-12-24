@@ -1,10 +1,10 @@
 # Slayers Wonderful English Patch
 
-Version **2026-12-24.3**, for the Japanese PlayStation release **SLPS-01599**.
+Version **2026-12-24.4**, for the Japanese PlayStation release **SLPS-01599**.
 
 ## Patch your image (Windows or Linux)
 
-1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-24.3.zip)
+1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-24.4.zip)
    and extract it. Install Python 3.10 or newer if needed.
 2. Open a terminal in the extracted folder and run the command for your system,
    replacing the example with the path to your **original Japanese BIN**:
@@ -58,6 +58,20 @@ retain the previous executable and already-loaded graphics.
 
 ## New in this release
 
+- Press Start on the title screen and choose **Movie Gallery**. All 24
+  story movies are available immediately, including the ending. No save
+  or game completion is required. Press Start to skip a movie and Cross
+  to go back one menu. The staff roll stays in the normal ending.
+- In **Vol. 2 – Lost Magic**, movies **08** and **09** are alternate
+  versions of Lina’s recap. The golem and goblin jokes depend on the
+  earlier meal choice on the Tyrell route. The Sairaag route plays
+  **10** instead. Movies **11** and **12** are separate story events.
+- Attacks, items and spells can start without waiting for the current
+  idle animation timer. Skills and combinations keep their original timing.
+- Corrected Lina’s shout in the ending to “Why, you...!”
+
+## December 24 dialogue update (included)
+
 - Revised 471 English entries across 981 appearances, including character
   banter, quest directions and puzzle instructions.
 - Restored landmarks, return destinations and the distinction between
@@ -83,7 +97,7 @@ consumable and is no longer sold or used in battle.
 Enemies now start their defeat animation as soon as the game registers
 their defeat. Previously, they could stand still for nearly four seconds
 while an idle timer ran out. The attack and defeat animations keep their
-original lengths. Party members keep their original timing.
+original lengths.
 
 ## December 23 dialogue and menu revision (included)
 
@@ -160,7 +174,7 @@ a claim of a complete Wonderful playthrough.
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original `sw.bin` | 523117728 | `93560e9c0151baa2fa1321fe056637ef8a42962ef65b80156191b45a1b4bbfc2` |
-| English `wonderful_patched.bin` | 523117728 | `1c46bebf52098dd7cfb1b15fa826846e7b270858727ef881659143772fe0e641` |
+| English `wonderful_patched.bin` | 523117728 | `e322823b50a88c189284be7c75d6908a4404e70aec7c58ceae625d284a155273` |
 | English `wonderful_patched.cue` | 83 | `de66f8498a58a5bc5f8aff03f53b01ee48a5258fe211a4046c37cb44da445eaa` |
 
 No input CUE is required or checked. The optional `--cue` argument is accepted
@@ -186,7 +200,7 @@ It packages an already-built translation; it does not build the translation
 from the original game assets. Parts are limited to 45 MiB each.
 
 ```sh
-python3 maintainer/build_release.py --patch-version 2026-12-24.3
+python3 maintainer/build_release.py --patch-version 2026-12-24.4
 ```
 
 ## Other languages

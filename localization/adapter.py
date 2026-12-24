@@ -12,7 +12,16 @@ TITLE = 'Slayers Wonderful'
 ELS = '/ELS/ELS.FS'
 TAG = '/ELS/ELS.TAG'
 EXE = '/SLPS_015.99'
-ENGLISH_HASH = '1c46bebf52098dd7cfb1b15fa826846e7b270858727ef881659143772fe0e641'
+ENGLISH_HASH = 'e322823b50a88c189284be7c75d6908a4404e70aec7c58ceae625d284a155273'
+
+# Title instructions, variables and header (including four new volume offsets).
+# Pin both sides after accounting for the menu, caption and lamp changes.
+GALLERY_PREFIXES = {
+    7: ('3f694d84ca5d7b1f6477d5badce8705b23669d95da5ff2f6c405ee777c29c8a7',
+        '669a00ac3fc211ed1f96323d82a45f65905d7efaa9d69752c11a598878374911'),
+    26: ('e06aee40428082a9ba4b4fa57ffb8020d48a4fcf5377534604278fa685aabf82',
+         '7a135d95a45a69a8967244228e839622d7b2a89b4ad7c87072da037b0cb70147'),
+}
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
@@ -104,7 +113,10 @@ class Project:
                 struct.pack_into('<I', expected_prefix, at, edit['after'])
             actual_prefix = self.base[start:start + base['offset_table']]
             verify_lamp_changes(expected_prefix, actual_prefix, i)
-            if expected_prefix != actual_prefix:
+            if i in GALLERY_PREFIXES:
+                if (digest(expected_prefix), digest(actual_prefix)) != GALLERY_PREFIXES[i]:
+                    raise ValueError(f'ELS {i}: title gallery prefix changed')
+            elif expected_prefix != actual_prefix:
                 raise ValueError('ELS code/control prefix changed')
             for raw in base['strings']:
                 used.update((int.from_bytes(raw[n:n + 2], 'big') for n in range(len(raw) - 1)))

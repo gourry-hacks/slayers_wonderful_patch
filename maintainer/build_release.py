@@ -29,7 +29,7 @@ EXPECTED = {'source': {'bin': {'name': 'sw.bin',
                     'sha256': '93560e9c0151baa2fa1321fe056637ef8a42962ef65b80156191b45a1b4bbfc2'}},
  'target': {'bin': {'name': 'wonderful_patched.bin',
                     'size': 523117728,
-                    'sha256': '1c46bebf52098dd7cfb1b15fa826846e7b270858727ef881659143772fe0e641'},
+                    'sha256': 'e322823b50a88c189284be7c75d6908a4404e70aec7c58ceae625d284a155273'},
             'cue': {'name': 'wonderful_patched.cue',
                     'size': 83,
                     'sha256': 'de66f8498a58a5bc5f8aff03f53b01ee48a5258fe211a4046c37cb44da445eaa'}}}
@@ -174,7 +174,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--target-cue", type=Path, help="legacy argument; CUE is generated"
     )
-    parser.add_argument("--patch-version", default="2026-12-24.3")
+    parser.add_argument("--patch-version", default="2026-12-24.4")
     return parser.parse_args()
 
 

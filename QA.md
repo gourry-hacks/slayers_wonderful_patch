@@ -1,3 +1,27 @@
+# Release verification — 2026-12-24.4
+
+The English BIN SHA-256 is
+`e322823b50a88c189284be7c75d6908a4404e70aec7c58ceae625d284a155273`.
+The CUE still references `wonderful_patched.bin`.
+
+- A fresh build and a separate application of the three XOR parts to the
+  original Japanese image reproduced the tested BIN and CUE byte for byte.
+- PCSX ReARMed played all 24 movies and skipped each with Start in separate
+  tests. Beetle PSX played the second recap and ending, and skipped the
+  opening and fashion show. No save was needed. Checks also covered returning
+  to the selected row, leaving the gallery and loading a Goblin Castle save.
+  Both emulators reached the field after the opening fight.
+- The gallery changes 16 sectors in title records 7 and 26 relative to the
+  combat and subtitle build. The localization adapter checks both title
+  prefixes. Export retained 3,319 entries across 6,766 occurrences.
+- The combat tests covered 83 matched commands, including physical attacks,
+  items, Flare Arrow and Sonic Blade. In five Goblin Castle victories all
+  15 enemy defeat animations started without an extra idle wait. The final
+  executable matches the tested combat build. Bosses and every combination
+  were outside the test set.
+- The opening subtitle of the ending was checked on decoded frames.
+  All 8,640 XA sectors in the 18 dialogue movies matched the original.
+
 # Release verification — 2026-12-24.3
 
 The English BIN SHA-256 is
