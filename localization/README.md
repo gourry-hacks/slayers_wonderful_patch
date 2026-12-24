@@ -14,7 +14,8 @@ existing glyphs. Every ELS record and disc extent keeps its original size;
 code/control prefixes stay byte-identical to the reviewed English base, and
 the TAG index stays byte-identical to the original. The adapter checks
 64 menu layout operands and 23 world caption sizes against the original
-disc. All other prefix bytes must match. If a bank overflows, the error
+disc. It also verifies the original and revised Fog Lamp menu and shop
+instructions against pinned hashes. All other prefix bytes must match. If a bank overflows, the error
 includes its required size and capacity. Shared indices below 205,
 scene-specific positioned labels identified in `menu_layout.json`, fixed
 executable labels, battle graphics and FMVs retain English.
@@ -107,7 +108,7 @@ python3 -m unittest discover -s localization/tests -v
 
 The adapter pins the English base and fails closed on a new release until its
 layout/font assumptions are reviewed. The current supported English base is
-**2026-12-24.1**, including the enemy defeat timing fix and the earlier
+**2026-12-24.2**, including the Fog Lamp, enemy defeat timing fix and earlier
 dialogue, world-map, menu and small-font revisions. Re-export against this base when updating a catalog. The same
 eighteen scene-specific positioned strings remain outside the primary
 catalog and retain English. Existing catalog files are never automatically overwritten.

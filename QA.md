@@ -1,3 +1,22 @@
+# Release verification — 2026-12-24.2
+
+The English BIN SHA-256 is
+`174bd15702a483b976708951a64539c0bfc4cb92b5ce7baa52e4c460d82b7a27`.
+The CUE is unchanged. The source-dependent XOR reproduces the tested image.
+
+- Both PCSX ReARMed and Beetle PSX showed the lamp setting and accepted
+  repeated changes from the Items menu on a pre-existing save.
+- In Goblin Castle on PCSX ReARMed, the same route triggered a random
+  battle with the lamp off and completed 200 tiles with the lamp on.
+  A separate scripted door encounter started with either setting.
+- An in-game save and cold reload preserved the lit lamp. Switching it
+  off again restored the original setting.
+- 12,126 encounter checks covered both states and threshold boundaries.
+  Menu checks covered all 41 script banks, empty and full inventories,
+  legacy stock, ordinary food use and 120 battle item lists.
+- The 127 changed sectors passed error detection and correction checks
+  against the previous release. Testing covered selected gameplay routes.
+
 # Release verification — 2026-12-24.1
 
 The English BIN SHA-256 is

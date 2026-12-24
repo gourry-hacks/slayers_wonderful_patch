@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "Slayers Wonderful English Patch",
   "disc_id": "SLPS-01599",
-  "patch_version": "2026-12-24.1",
+  "patch_version": "2026-12-24.2",
   "source": {
     "bin": {
       "name": "sw.bin",
@@ -14,7 +14,7 @@
     "bin": {
       "name": "wonderful_patched.bin",
       "size": 523117728,
-      "sha256": "72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254"
+      "sha256": "174bd15702a483b976708951a64539c0bfc4cb92b5ce7baa52e4c460d82b7a27"
     },
     "cue": {
       "name": "wonderful_patched.cue",
@@ -27,26 +27,26 @@
       "format": "SLRXOR1",
       "storage": "xz",
       "block_size": 65536,
-      "record_count": 2504,
-      "delta_size": 164132232,
-      "delta_sha256": "ac42e2cf6fd721d93304bb1bac49823ec70713f94741c38745b0e0763e221f9b",
-      "stored_size": 103471512,
-      "stored_sha256": "c727555f5229ab1b464e2daed17900a200ba73c33538938483dd1739419b975d",
+      "record_count": 2509,
+      "delta_size": 164459972,
+      "delta_sha256": "1dc683e462cae4528d67b8792896b66f2045bc693142a2909bbf8fde3b3e167d",
+      "stored_size": 103471592,
+      "stored_sha256": "c835e6f211d02180402cd12e3767af66fd01338968c5c317a9a8f47db4a32443",
       "parts": [
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part01",
           "size": 47185920,
-          "sha256": "edd21b0bcef863b94b8b84e22fc968d4be95b9dbc4df76cbdcd4e35e051912a4"
+          "sha256": "33f969a0d76cf8bee6e77863e6a3399bb19f2fec6c688627a149c47a45ec4244"
         },
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part02",
           "size": 47185920,
-          "sha256": "00dcbcf7cb93927dfa6a43cdabdbc17ba0d09dba138f63bb66e6524fffbb821d"
+          "sha256": "5f9e43552e67383c9a7a846beac9e693a51d1f6eab3098b1518aa6290b6df71c"
         },
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part03",
-          "size": 9099672,
-          "sha256": "75635721f9e105e276353edc1a61b4d1363f90352128c4e1c828638666264ce4"
+          "size": 9099752,
+          "sha256": "0e254831ac0970a3fcf8c99ebca74122af21837e45d93f374c9eeab1696b8f94"
         }
       ]
     }

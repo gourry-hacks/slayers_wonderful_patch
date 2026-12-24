@@ -12,10 +12,26 @@ TITLE = 'Slayers Wonderful'
 ELS = '/ELS/ELS.FS'
 TAG = '/ELS/ELS.TAG'
 EXE = '/SLPS_015.99'
-ENGLISH_HASH = '72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254'
+ENGLISH_HASH = '174bd15702a483b976708951a64539c0bfc4cb92b5ce7baa52e4c460d82b7a27'
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+def verify_lamp_changes(expected, actual, index):
+    """Accept only the reviewed field menu and the single affected shop."""
+    ranges = [(5539, 6192,
+               '9011765f7b6045c9da34ce532810d80750e041bd36ba18c9fe14cff5af1a19ac',
+               '552d8ea1382619d6aee106972be67edc7c7a43cda8695407d06de197319a834d')]
+    if index == 34:
+        ranges.append((18002, 18019,
+                       '61fbadc0bb4dd3b507502cd6e07c2bc384e4d52d66eff62184586d9d352c72b7',
+                       '5934e24ae12fe97a08c77feafefd792ba620ca665bae3cf4406179431c472021'))
+    for first, end, before, after in ranges:
+        span = slice(32 + first * 4, 32 + end * 4)
+        if digest(expected[span]) != before or digest(actual[span]) != after:
+            raise ValueError(f'ELS {index}: Fog Lamp instructions changed at PC {first}')
+        expected[span] = actual[span]
+
 
 def primary_encode(text, mapping):
     out = bytearray()
@@ -86,7 +102,9 @@ class Project:
                 if struct.unpack_from('<I', expected_prefix, at)[0] != edit['before']:
                     raise ValueError('reviewed world-caption size changed in source')
                 struct.pack_into('<I', expected_prefix, at, edit['after'])
-            if expected_prefix != self.base[start:start + base['offset_table']]:
+            actual_prefix = self.base[start:start + base['offset_table']]
+            verify_lamp_changes(expected_prefix, actual_prefix, i)
+            if expected_prefix != actual_prefix:
                 raise ValueError('ELS code/control prefix changed')
             for raw in base['strings']:
                 used.update((int.from_bytes(raw[n:n + 2], 'big') for n in range(len(raw) - 1)))
