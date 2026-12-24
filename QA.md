@@ -1,3 +1,28 @@
+# Release verification — 2026-12-24.1
+
+The English BIN SHA-256 is
+`72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254`.
+The CUE is unchanged. Start from the supported Japanese BIN and boot the
+new image with automatic state resume disabled.
+
+- Only one executable sector differs from December 23. Its error detection
+  and correction data passed regeneration. No scripts or assets changed.
+- In 320 paired instruction tests, the only change to participant records
+  was a cleared wait timer on newly defeated enemies. The checks included
+  all 64 combinations of simultaneous party and enemy defeats.
+- PCSX ReARMed covered 30 enemy defeats in ten fights. Four used the usual
+  Goblin Castle encounter. Six used staged groups with longer idle timers.
+  The extra wait dropped from as many as 236 video frames to zero. Damage
+  values, damage timing, defeat animation lengths and victory outcomes
+  matched the preceding release.
+- Beetle PSX confirmed three more defeats with long idle timers. Both
+  emulators also passed the first battle and returned to the field.
+- Applying the packaged XOR to the original Japanese disc reproduced
+  the tested BIN and CUE byte for byte.
+
+These checks cover selected encounters. Bosses and every skill combination
+have not been played through individually.
+
 # Release verification — 2026-12-23.1
 
 The English BIN SHA-256 is

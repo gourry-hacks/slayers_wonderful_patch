@@ -1,10 +1,10 @@
 # Slayers Wonderful English Patch
 
-Version **2026-12-23.1**, for the Japanese PlayStation release **SLPS-01599**.
+Version **2026-12-24.1**, for the Japanese PlayStation release **SLPS-01599**.
 
 ## Patch your image (Windows or Linux)
 
-1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-23.1.zip)
+1. [Download the complete patch ZIP](https://github.com/gourry-hacks/slayers_wonderful_patch/archive/refs/tags/v2026-12-24.1.zip)
    and extract it. Install Python 3.10 or newer if needed.
 2. Open a terminal in the extracted folder and run the command for your system,
    replacing the example with the path to your **original Japanese BIN**:
@@ -57,6 +57,13 @@ from a fresh boot and use an ordinary memory-card save: old emulator save states
 retain the previous executable and already-loaded graphics.
 
 ## New in this release
+
+Enemies now start their defeat animation as soon as the game registers
+their defeat. Previously, they could stand still for nearly four seconds
+while an idle timer ran out. The attack and defeat animations keep their
+original lengths. Party members keep their original timing.
+
+## December 23 dialogue and menu revision (included)
 
 - Revises 501 English entries across 1,330 uses. Restores character voices,
   joke setups, directions, puzzle clues and missing details in side quests.
@@ -131,7 +138,7 @@ a claim of a complete Wonderful playthrough.
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original `sw.bin` | 523117728 | `93560e9c0151baa2fa1321fe056637ef8a42962ef65b80156191b45a1b4bbfc2` |
-| English `wonderful_patched.bin` | 523117728 | `084a159d47215edc925153260d0ee8e1063853b91dc211f8f40c5645b124122c` |
+| English `wonderful_patched.bin` | 523117728 | `72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254` |
 | English `wonderful_patched.cue` | 83 | `de66f8498a58a5bc5f8aff03f53b01ee48a5258fe211a4046c37cb44da445eaa` |
 
 No input CUE is required or checked. The optional `--cue` argument is accepted
@@ -157,7 +164,7 @@ It packages an already-built translation; it does not build the translation
 from the original game assets. Parts are limited to 45 MiB each.
 
 ```sh
-python3 maintainer/build_release.py --patch-version 2026-12-23.1
+python3 maintainer/build_release.py --patch-version 2026-12-24.1
 ```
 
 ## Other languages

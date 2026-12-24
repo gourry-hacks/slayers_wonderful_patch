@@ -12,7 +12,7 @@ TITLE = 'Slayers Wonderful'
 ELS = '/ELS/ELS.FS'
 TAG = '/ELS/ELS.TAG'
 EXE = '/SLPS_015.99'
-ENGLISH_HASH = '084a159d47215edc925153260d0ee8e1063853b91dc211f8f40c5645b124122c'
+ENGLISH_HASH = '72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254'
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()

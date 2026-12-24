@@ -107,8 +107,8 @@ python3 -m unittest discover -s localization/tests -v
 
 The adapter pins the English base and fails closed on a new release until its
 layout/font assumptions are reviewed. The current supported English base is
-**2026-12-23.1**, including the dialogue, world-map, menu and small-font
-revisions. Re-export against this base when updating a catalog. The same
+**2026-12-24.1**, including the enemy defeat timing fix and the earlier
+dialogue, world-map, menu and small-font revisions. Re-export against this base when updating a catalog. The same
 eighteen scene-specific positioned strings remain outside the primary
 catalog and retain English. Existing catalog files are never automatically overwritten.
 Keep original-disc extraction local;

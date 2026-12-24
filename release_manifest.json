@@ -2,7 +2,7 @@
   "schema": 1,
   "project": "Slayers Wonderful English Patch",
   "disc_id": "SLPS-01599",
-  "patch_version": "2026-12-23.1",
+  "patch_version": "2026-12-24.1",
   "source": {
     "bin": {
       "name": "sw.bin",
@@ -14,7 +14,7 @@
     "bin": {
       "name": "wonderful_patched.bin",
       "size": 523117728,
-      "sha256": "084a159d47215edc925153260d0ee8e1063853b91dc211f8f40c5645b124122c"
+      "sha256": "72404b898677e5d712a8b8e03549c117b6db327ae0fa324c9fa17a37ecad7254"
     },
     "cue": {
       "name": "wonderful_patched.cue",
@@ -29,24 +29,24 @@
       "block_size": 65536,
       "record_count": 2504,
       "delta_size": 164132232,
-      "delta_sha256": "1a071dab5362a927e402174a51037b7eb3a09efef07a4ec16ca9319932e6f6c7",
-      "stored_size": 103474124,
-      "stored_sha256": "6aaf131893af729da67c9cfb49a0abb6834dcf4ede3ae7ff068f8ea3b43e4307",
+      "delta_sha256": "ac42e2cf6fd721d93304bb1bac49823ec70713f94741c38745b0e0763e221f9b",
+      "stored_size": 103471512,
+      "stored_sha256": "c727555f5229ab1b464e2daed17900a200ba73c33538938483dd1739419b975d",
       "parts": [
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part01",
           "size": 47185920,
-          "sha256": "97f50ae3e91ac0805c5a8ce65be510c514a80d77ff054746beb01cbb19665081"
+          "sha256": "edd21b0bcef863b94b8b84e22fc968d4be95b9dbc4df76cbdcd4e35e051912a4"
         },
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part02",
           "size": 47185920,
-          "sha256": "a936b5230f3702e2d7269e1134f334b0553e0ba4af27d2c12489e4bb3be9c724"
+          "sha256": "00dcbcf7cb93927dfa6a43cdabdbc17ba0d09dba138f63bb66e6524fffbb821d"
         },
         {
           "path": "patches/wonderful_patched.bin.slrxor.xz.part03",
-          "size": 9102284,
-          "sha256": "4ec4df919b82ea5944c6aa6bb9ee3ac06b3fdaf4bfb8247a4604bbd79ccad520"
+          "size": 9099672,
+          "sha256": "75635721f9e105e276353edc1a61b4d1363f90352128c4e1c828638666264ce4"
         }
       ]
     }
